@@ -18,7 +18,6 @@ I'm based in Kuala Lumpur, Malaysia, with 10 years of IT experience at companies
 
 | Project | What it does | Status | Last updated |
 | --- | --- | --- | --- |
-| [Painpoint Atlas](https://github.com/kelvinlee97/painpoint-atlas) | Finds recurring customer problems in low-rated App Store and Google Play reviews. | Dashboard online | 2026-12-29 |
 | [Web2MD](https://github.com/kelvinlee97/web2md) | Chrome extension that converts articles to Markdown locally and checks for missing content. | Manual install | 2026-12-29 |
 | [Codex Usage Menubar](https://github.com/kelvinlee97/codex-usage-menubar) | macOS menu bar app that shows Codex CLI usage limits, reset times, and credits. | Build from source | 2026-09-15 |
 
