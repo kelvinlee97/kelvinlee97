@@ -1,21 +1,29 @@
 # Kelvin Lee
 
-AI engineer in progress, coming from cloud infrastructure and DevOps. I build small, useful tools and work on AI-native development: agent loops, harnesses, and context engineering.
+**I help small businesses and teams spend less time on repetitive work through IT automation and AI workflows.**
 
-### Building
+I'm based in Kuala Lumpur, Malaysia, with 10 years of IT experience at companies, including cloud infrastructure and DevOps.
 
-| Project | What it does | Status |
-| --- | --- | --- |
-| [Painpoint Atlas](https://github.com/kelvinlee97/painpoint-atlas) | Turns 1–3★ App Store and Google Play reviews into evidence-backed pain points and testable business opportunities. | Running, refreshed daily |
-| [Codex Usage Menubar](https://github.com/kelvinlee97/codex-usage-menubar) | macOS menu-bar app for Codex CLI's 5-hour and 7-day usage windows, reset times, and credit balance. | Working, build from source |
-| [Web2MD](https://github.com/kelvinlee97/web2md) | Chrome extension that converts an article to Markdown locally and reports what didn't make it through. | Preparing Chrome Web Store 1.0 |
-| [Perch](https://github.com/kelvinlee97/Perch) | Local-first macOS to-do companion: a desktop bird that keeps one task in focus at a time. | Early preview |
-| [ClaimFlow](https://github.com/kelvinlee97/ClaimFlow) | WhatsApp-based promotional claim management with AI-assisted receipt review. | v1 rebuild on Next.js + Supabase |
+[**View services on kelvin.ink**](https://kelvin.ink) · [Read my wiki](https://wiki.kelvin.ink) · [Contact me on X](https://x.com/kelvinlee97k)
 
-### Stack
+## What I do
 
-TypeScript · Python · Swift · Bash · Next.js · Supabase · Vercel · Cloudflare · Claude Code
+- Build WhatsApp assistants that answer customer inquiries, save leads, and send follow-up reminders.
+- Set up AI to extract data from receipts, invoices, and forms for your staff to review.
+- Automate data sync, recurring reports, and other IT tasks, and handle deployment and monitoring.
 
-Earlier infrastructure work: [Kubernetes](https://github.com/kelvinlee97/Kubernetes) · [Terraform](https://github.com/kelvinlee97/Terraform) · [Docker](https://github.com/kelvinlee97/Docker) · [Ansible](https://github.com/kelvinlee97/Ansible) · [Prometheus](https://github.com/kelvinlee97/Prometheus) · [Grafana](https://github.com/kelvinlee97/Grafana)
+<!-- PROJECTS:START -->
 
-I work from first principles, keep systems small, and write down what I learn.
+## Current projects
+
+| Project | What it does | Status | Last updated |
+| --- | --- | --- | --- |
+| [Painpoint Atlas](https://github.com/kelvinlee97/painpoint-atlas) | Finds recurring customer problems in low-rated App Store and Google Play reviews. | Dashboard online | 2026-12-29 |
+| [Web2MD](https://github.com/kelvinlee97/web2md) | Chrome extension that converts articles to Markdown locally and checks for missing content. | Manual install | 2026-12-29 |
+| [Codex Usage Menubar](https://github.com/kelvinlee97/codex-usage-menubar) | macOS menu bar app that shows Codex CLI usage limits, reset times, and credits. | Build from source | 2026-09-15 |
+
+<!-- PROJECTS:END -->
+
+## Notes
+
+At [wiki.kelvin.ink](https://wiki.kelvin.ink), I publish notes in Chinese on AI engineering, with links to the original sources.
