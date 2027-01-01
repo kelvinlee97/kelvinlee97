@@ -4,7 +4,7 @@
 
 I'm based in Kuala Lumpur, Malaysia, with 10 years of IT experience at companies, including cloud infrastructure and DevOps.
 
-[**View services on kelvin.ink**](https://kelvin.ink) · [Read my wiki](https://wiki.kelvin.ink) · [Contact me on X](https://x.com/kelvinlee97k)
+[**View services on kelvin.ink**](https://kelvin.ink) · [Contact me on X](https://x.com/kelvinlee97k)
 
 ## What I do
 
@@ -22,7 +22,3 @@ I'm based in Kuala Lumpur, Malaysia, with 10 years of IT experience at companies
 | [Codex Usage Menubar](https://github.com/kelvinlee97/codex-usage-menubar) | macOS menu bar app that shows Codex CLI usage limits, reset times, and credits. | Build from source | 2026-09-15 |
 
 <!-- PROJECTS:END -->
-
-## Notes
-
-At [wiki.kelvin.ink](https://wiki.kelvin.ink), I publish notes in Chinese on AI engineering, with links to the original sources.
